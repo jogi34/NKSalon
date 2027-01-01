@@ -1,13 +1,14 @@
 # NK Salon
 
-A static NK Salon website prepared for GitHub Pages. It includes a landing page, a guided virtual tour, an Instagram-style salon page, and three video reels.
+A static NK Salon website prepared for GitHub Pages. The home page opens directly to the services section of the guided tour. The previous landing page and its three video reels remain available as `explore.html`.
 
 ## Preview locally
 
 Open `index.html` in a browser. The other experiences are also available directly:
 
-- `tour.html` — guided salon walkthrough
+- `tour.html` — guided salon walkthrough and services
 - `instagram.html` — Instagram-style page with services and WhatsApp links
+- `explore.html` — experience chooser and video reels
 
 ## Publish with GitHub Pages
 
